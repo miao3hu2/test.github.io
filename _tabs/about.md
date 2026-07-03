@@ -8,7 +8,7 @@ order: 1
 
 Hello, this is Miao Hu. I am currently a PhD student in CNRS Laboratoire de Physique Théorique de Toulouse, France. I have visited many countries in my previous education. I have obtained a M.Sc. degree in physics from Heidelberg University, Germany, a B.Sc. degree major in physics and minor in math from Trent University, Canada, and another B.Sc degree in physics from Tianjin Normal University, China.
 
-I have spent many years in learning and also working as a researcher in different topics in physics, such as, astrophysics, optics, high energy physics, and quantum information. I choosed to explore these topics mostly because at that time I found some elegant mathematical concepts are used for constructing interesting equations in these domains. 
+I have spent many years in learning and also working as a researcher in different topics in physics, such as, astrophysics, optics, high energy physics, and quantum information. I chose to explore these topics mostly because at that time I found some elegant mathematical concepts are used for constructing interesting equations in these domains. 
 
 I do not restrict myself in a particular domain, but I really like to work in applied mathematics. Depending on the need, I may pick up a new theory and try my hardest to understand it subtleties. 
 
