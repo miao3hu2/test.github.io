@@ -5,7 +5,7 @@ order: 3
 ## Articles
 
 - **Multi-entropy in random tensor networks**  
-  \[arXiv, [DOI](https://doi.org/10.48550/arXiv.2606.04470)\]  
+  \[J. High Energ. Phys. 2026, 136, [DOI](https://doi.org/10.1007/jhep08(2026)136)\]  
   with Simon Lin and Ion Nechita
 
 - **Canonical partial ordering from min-cuts and quantum entanglement in random tensor networks**  
