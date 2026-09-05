@@ -12,10 +12,6 @@ I have spent many years in learning and also working as a researcher in differen
 
 I do not restrict myself in a particular domain, but I really like to work in applied mathematics. Depending on the need, I may pick up a new theory and try my hardest to understand it subtleties. 
 
-Currently, I am interested in random matrix theory and its extension to tensors. More precisely, I am thinking about questions such as 
-- In what ways is random matrix theory helpful for AI model training?
-- How to better characterize the "distribution" of random tensors?
-- What are the features of the data that can be well approximated by tensor networks? 
-- Can we add evolutions to the distributions of random matrices to make the theory more adapted for studying quantum thermolization? 
+Currently, I am interested in random matrix theory, its extension to tensors, and stochastic differential equations. I have the intuition that a better understanding of the connection between thermodynamics and information theory sits on the development of these tools. Moreover, many economy and social behaviors can be well described by these probabilistic tools. I believe that this interdisplineary subject has a lot to discover and one thing that is clearly missing is an AI integrated program that helps people to simulate and visualize stochastic process. I am working on writing such a program now. 
 
 I am looking for a job that needs me to tackle practical questions in machine learning. Nevertheless, I keep thinking for developing random tensor theory and descripting complexity behavior in many-body physics. 
